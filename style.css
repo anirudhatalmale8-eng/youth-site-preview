@@ -230,12 +230,3 @@ footer .legal{border-top:1px solid rgba(255,255,255,.12);margin-top:2.5rem;paddi
 .mod .ticks li{padding-left:1.4rem}
 .mod .ticks li::before{background:var(--teal);width:.55rem;height:.55rem;top:.6em;left:.2rem}
 
-/* modules v2: plain white cards, faint number, small dots (client request) */
-.mod{border:1px solid var(--line);box-shadow:none;transition:.25s}
-.mod:hover{box-shadow:0 14px 30px rgba(18,38,58,.08)}
-.mod .mod-head,.mod:nth-child(3n+2) .mod-head,.mod:nth-child(3n) .mod-head{background:none;color:var(--ink);padding:1.6rem 1.7rem .4rem}
-.mod .mod-num,.mod:nth-child(3n+2) .mod-num{background:none;min-width:0;width:auto;height:auto;font-size:2.2rem;font-weight:600;color:color-mix(in srgb,var(--teal) 28%,#fff);line-height:1}
-.mod-head h3{font-size:1.2rem}
-.mod .ticks{padding:.6rem 1.7rem 1.6rem}
-.mod .ticks li{color:var(--muted);margin-bottom:.45rem;padding-left:1.1rem}
-.mod .ticks li::before{width:.42rem;height:.42rem;top:.62em;left:0}
