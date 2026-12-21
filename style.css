@@ -225,3 +225,7 @@ footer .legal{border-top:1px solid rgba(255,255,255,.12);margin-top:2.5rem;paddi
 .mod-wide{grid-column:1/-1}
 .mod-wide .ticks{columns:2;column-gap:2.5rem}.mod-wide .ticks li{break-inside:avoid}
 @media (max-width:860px){.mods{grid-template-columns:1fr}.mod-wide .ticks{columns:1}}
+
+/* modules: classic round bullet points */
+.mod .ticks li{padding-left:1.4rem}
+.mod .ticks li::before{background:var(--teal);width:.55rem;height:.55rem;top:.6em;left:.2rem}
