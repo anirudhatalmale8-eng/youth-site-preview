@@ -258,3 +258,12 @@ footer .legal{border-top:1px solid rgba(255,255,255,.12);margin-top:2.5rem;paddi
 #modules .mod .ticks{padding:.9rem 1.2rem 1rem}
 #modules .mod .ticks li{font-size:.88rem;line-height:1.45;margin-bottom:.35rem;padding-left:1.1rem}
 #modules .mod .ticks li::before{width:.4rem;height:.4rem;top:.55em}
+
+/* squarer boxes: small corners like the reference site */
+#modules .mod,#support .way{border-radius:6px}
+#modules .mod-head{border-radius:0}
+#support .ways{max-width:1180px}
+#support .way{padding:1.4rem 1.4rem}
+#support .way h3{font-size:1.08rem}
+#support .way p{font-size:.9rem;line-height:1.55}
+#support .way-num{border-radius:6px;width:40px;height:40px}
