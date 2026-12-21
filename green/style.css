@@ -176,3 +176,13 @@ footer .legal{border-top:1px solid rgba(255,255,255,.12);margin-top:2.5rem;paddi
   footer .cols{grid-template-columns:1fr}
   .form,.info{padding:1.5rem}
 }
+
+/* who it's for */
+.who{display:flex;flex-wrap:wrap;justify-content:center;gap:1.5rem;margin-top:2.6rem}
+.wcard{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:1.8rem 1.6rem;flex:0 1 calc((100% - 3rem)/3);transition:.25s}
+.wcard:hover{transform:translateY(-4px);box-shadow:0 18px 34px rgba(18,38,58,.10)}
+.wcard h3{font-size:1.15rem;margin:1rem 0 .5rem}
+.wcard p{color:var(--muted);margin:0;font-size:.98rem}
+.wicon{width:50px;height:50px;border-radius:50%;display:grid;place-items:center;color:var(--teal);background:color-mix(in srgb,var(--teal) 12%,#fff)}
+@media (max-width:1020px){.wcard{flex-basis:calc((100% - 1.5rem)/2)}}
+@media (max-width:640px){.wcard{flex-basis:100%}}
