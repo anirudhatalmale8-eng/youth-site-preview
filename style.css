@@ -210,3 +210,18 @@ footer .legal{border-top:1px solid rgba(255,255,255,.12);margin-top:2.5rem;paddi
 .journey h3{font-size:1.15rem}.journey p{color:var(--muted);margin:0;font-size:.97rem}
 @media (max-width:1020px){.aud{grid-template-columns:1fr}.journey{grid-template-columns:1fr 1fr;row-gap:2.4rem}.journey::before{display:none}}
 @media (max-width:640px){.journey{grid-template-columns:1fr}}
+
+/* programme modules */
+.mods{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin-top:2.6rem}
+.mod{background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 8px 24px rgba(18,38,58,.07)}
+.mod-head{display:flex;align-items:center;gap:1rem;padding:1.1rem 1.5rem;background:var(--teal);color:#fff}
+.mod:nth-child(3n+2) .mod-head{background:var(--sun);color:var(--ink)}
+.mod:nth-child(3n) .mod-head{background:var(--ink)}
+.mod-head h3{margin:0;font-size:1.2rem}
+.mod-num{font-family:Outfit;font-weight:800;font-size:1.05rem;min-width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.2)}
+.mod:nth-child(3n+2) .mod-num{background:rgba(0,0,0,.08)}
+.mod .ticks{margin:0;padding:1.3rem 1.5rem 1.4rem}
+.mod .ticks li{font-size:.98rem;color:#2c3a48}
+.mod-wide{grid-column:1/-1}
+.mod-wide .ticks{columns:2;column-gap:2.5rem}.mod-wide .ticks li{break-inside:avoid}
+@media (max-width:860px){.mods{grid-template-columns:1fr}.mod-wide .ticks{columns:1}}
