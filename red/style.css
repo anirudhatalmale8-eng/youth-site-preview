@@ -240,3 +240,10 @@ footer .legal{border-top:1px solid rgba(255,255,255,.12);margin-top:2.5rem;paddi
 .way h3{font-size:1.18rem}.way p{color:var(--muted);margin:0;font-size:.98rem}
 @media (max-width:1020px){.way{flex-basis:calc((100% - 1.5rem)/2)}}
 @media (max-width:640px){.way{flex-basis:100%}}
+
+/* ways: equal-size boxes (client request) */
+#support .ways{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:1fr;gap:1.5rem;max-width:1000px;margin-inline:auto}
+#support .way{grid-column:span 2;display:flex;flex-direction:column}
+#support .way:nth-child(4){grid-column:2/span 2}
+@media (max-width:1020px){#support .ways{grid-template-columns:1fr 1fr;grid-auto-rows:auto}#support .way,#support .way:nth-child(4){grid-column:auto}#support .way:nth-child(5){grid-column:1/-1;max-width:calc(50% - .75rem);justify-self:center}}
+@media (max-width:640px){#support .ways{grid-template-columns:1fr}#support .way:nth-child(5){max-width:none}}
