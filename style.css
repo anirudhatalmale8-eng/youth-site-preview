@@ -1,4 +1,4 @@
-:root{--ink:#12263a;--teal:#c8102e;--teal-2:#8f0a20;--coral:#c8102e;--sun:#ffc857;--cream:#fbf6ee;--line:#e7dfd2;--muted:#5d6b78;--r:18px}
+:root{--ink:#12263a;--teal:#0d4f4a;--teal-2:#0a3d39;--coral:#13866f;--sun:#ffc857;--cream:#fbf6ee;--line:#e7dfd2;--muted:#5d6b78;--r:18px}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.6;font-size:17px}
 img{max-width:100%;display:block}a{color:inherit}
@@ -10,12 +10,12 @@ p{margin:0 0 1em}
 .wrap{width:min(1180px,100% - 40px);margin-inline:auto}
 .eyebrow{display:inline-block;font-weight:700;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--coral);margin-bottom:.8rem}
 .btn{display:inline-flex;align-items:center;gap:.5em;padding:.85em 1.5em;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid transparent;transition:.2s;font-size:1rem;cursor:pointer;font-family:inherit}
-.btn-coral{background:var(--coral);color:#fff}.btn-coral:hover{background:#a00c24}
+.btn-coral{background:var(--coral);color:#fff}.btn-coral:hover{background:#0e6b59}
 .btn-line{border-color:currentColor}.btn-line:hover{background:rgba(255,255,255,.12)}
 .btn-dark{background:var(--ink);color:#fff}.btn-dark:hover{background:#000}
 
 /* top bar + header */
-.topbar{background:var(--teal-2);color:#ffe1e1;font-size:.85rem}
+.topbar{background:var(--teal-2);color:#d7ece8;font-size:.85rem}
 .topbar .wrap{display:flex;justify-content:space-between;gap:1rem;padding:.5rem 0;flex-wrap:wrap}
 .topbar a{text-decoration:none}
 header.site{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line)}
@@ -27,14 +27,14 @@ nav.main ul{list-style:none;margin:0;padding:0;display:flex;align-items:center;g
 nav.main a{display:block;padding:.6rem .85rem;text-decoration:none;font-weight:600;border-radius:10px}
 nav.main a:hover,nav.main a.active{background:var(--cream);color:var(--teal)}
 nav.main .btn{margin-left:.5rem;padding:.65em 1.3em}
-nav.main .btn:hover{background:#a00c24;color:#fff}
+nav.main .btn:hover{background:#0e6b59;color:#fff}
 .burger{display:none;background:var(--cream);border:0;width:46px;height:46px;border-radius:12px;cursor:pointer}
 .burger span{display:block;width:20px;height:2px;background:var(--ink);margin:4px auto;transition:.2s}
 
 /* hero */
 .hero{background:var(--teal);color:#fff;position:relative;overflow:hidden}
 .hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center;padding:5rem 0 5.5rem}
-.hero p.lead{font-size:1.2rem;color:#ffe1e1;max-width:34em}
+.hero p.lead{font-size:1.2rem;color:#d7ece8;max-width:34em}
 .hero .eyebrow{color:var(--sun)}
 .hero .actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.6rem}
 .hero-img{position:relative}
@@ -47,7 +47,7 @@ nav.main .btn:hover{background:#a00c24;color:#fff}
 
 /* page hero (inner) */
 .page-hero{background:var(--teal);color:#fff;padding:4.5rem 0 4rem;position:relative;overflow:hidden}
-.page-hero p{color:#ffe1e1;font-size:1.15rem;max-width:40em;margin:0}
+.page-hero p{color:#d7ece8;font-size:1.15rem;max-width:40em;margin:0}
 .page-hero .eyebrow{color:var(--sun)}
 
 section{padding:5.5rem 0}
@@ -65,7 +65,7 @@ p.sub{color:var(--muted);font-size:1.1rem;max-width:44em}
 .card:hover{transform:translateY(-6px);box-shadow:0 22px 40px rgba(18,38,58,.12)}
 .card img{aspect-ratio:16/11;object-fit:cover;width:100%}
 .card .body{padding:1.5rem 1.5rem 1.7rem;display:flex;flex-direction:column;flex:1}
-.card .tag{font-size:.75rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--teal);background:#fde7e9;border-radius:999px;padding:.3em .8em;align-self:flex-start;margin-bottom:.8rem}
+.card .tag{font-size:.75rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--teal);background:#e3f1ef;border-radius:999px;padding:.3em .8em;align-self:flex-start;margin-bottom:.8rem}
 .card p{color:var(--muted);flex:1}
 .card .more{font-weight:700;color:var(--coral)}
 
@@ -102,7 +102,7 @@ p.sub{color:var(--muted);font-size:1.1rem;max-width:44em}
 .tile{border-radius:var(--r);padding:2rem 1.7rem;color:#fff;display:flex;flex-direction:column;min-height:250px}
 .tile p{opacity:.9;flex:1}
 .tile .btn{align-self:flex-start;background:#fff;color:var(--ink)}
-.t1{background:var(--teal)}.t2{background:var(--sun);color:var(--ink)}.t2 .icon{background:rgba(0,0,0,.08)}.t2 .icon svg{stroke:var(--ink)}.t3{background:var(--ink)}
+.t1{background:var(--sun);color:var(--ink)}.t1 .icon{background:rgba(0,0,0,.08)}.t1 .icon svg{stroke:var(--ink)}.t2{background:var(--teal)}.t3{background:var(--ink)}
 .icon{width:54px;height:54px;border-radius:14px;background:rgba(255,255,255,.18);display:grid;place-items:center;margin-bottom:1.1rem}
 
 /* newsletter */
@@ -126,8 +126,8 @@ p.sub{color:var(--muted);font-size:1.1rem;max-width:44em}
 .form input:focus,.form textarea:focus,.form select:focus{outline:none;border-color:var(--teal)}
 .info{background:var(--teal);color:#fff;border-radius:24px;padding:2.2rem}
 .info h3{color:var(--sun)}
-.info p{color:#ffe1e1}
-.note{display:none;margin-top:1rem;background:#fde7e9;color:var(--teal);padding:.9rem 1rem;border-radius:12px;font-weight:600}
+.info p{color:#d7ece8}
+.note{display:none;margin-top:1rem;background:#e3f1ef;color:var(--teal);padding:.9rem 1rem;border-radius:12px;font-weight:600}
 
 /* faq */
 details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.1rem 1.3rem;margin-bottom:.8rem}
@@ -176,12 +176,6 @@ footer .legal{border-top:1px solid rgba(255,255,255,.12);margin-top:2.5rem;paddi
   footer .cols{grid-template-columns:1fr}
   .form,.info{padding:1.5rem}
 }
-
-/* red theme: yellow buttons on red backgrounds */
-.hero .btn-coral,.page-hero .btn-coral{background:var(--sun);color:var(--ink)}
-.hero .btn-coral:hover{background:#ffb627}
-.hero-img .badge b{color:var(--teal)}
-.cta{background:var(--teal-2)}
 
 /* who it's for */
 .who{display:flex;flex-wrap:wrap;justify-content:center;gap:1.5rem;margin-top:2.6rem}
@@ -240,3 +234,10 @@ footer .legal{border-top:1px solid rgba(255,255,255,.12);margin-top:2.5rem;paddi
 .way h3{font-size:1.18rem}.way p{color:var(--muted);margin:0;font-size:.98rem}
 @media (max-width:1020px){.way{flex-basis:calc((100% - 1.5rem)/2)}}
 @media (max-width:640px){.way{flex-basis:100%}}
+
+/* no-red green theme: yellow buttons on green backgrounds */
+.hero .btn-coral,.page-hero .btn-coral{background:var(--sun);color:var(--ink)}
+.hero .btn-coral:hover{background:#ffb627}
+.hero-img .badge b{color:var(--teal)}
+.cta{background:var(--teal-2)}
+.blob.b{background:var(--sun)}
